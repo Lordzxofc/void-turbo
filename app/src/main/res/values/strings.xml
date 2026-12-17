@@ -1,8 +1,6 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">VOID Turbo</string>
-    <string name="notif_channel_name">VOID Turbo Ativo</string>
-    <string name="notif_channel_desc">Mantém a barra lateral e a telemetria flutuante funcionando durante os jogos.</string>
-    <string name="a11y_service_label">VOID Turbo — Atalho de Print</string>
-    <string name="a11y_service_desc">Usado exclusivamente para tirar captura de tela ao tocar em Print na barra lateral. Não lê o conteúdo da tela.</string>
+    <string name="accessibility_desc">Detecta automaticamente quando um jogo da biblioteca abre ou fecha para exibir o HUD e restaurar a taxa de atualização com segurança.</string>
+    <string name="notif_channel_name">VOID Turbo Overlay</string>
+    <string name="notif_channel_desc">Mantém o HUD flutuante e a barra lateral ativos durante jogos.</string>
 </resources>

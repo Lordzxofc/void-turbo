@@ -1,19 +1,18 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.VoidTurbo" parent="Theme.Material3.Dark.NoActionBar">
-        <item name="android:colorBackground">@color/amoled_black</item>
-        <item name="colorPrimary">@color/accent_default</item>
-        <item name="colorOnPrimary">@color/accent_on_default</item>
-        <item name="colorSurface">@color/surface_amoled</item>
-        <item name="colorOnSurface">@color/text_primary</item>
-        <item name="android:windowBackground">@color/amoled_black</item>
-        <item name="android:statusBarColor">@android:color/transparent</item>
-        <item name="android:navigationBarColor">@android:color/transparent</item>
+    <style name="Theme.VoidTurbo" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/void_accent_cyan</item>
+        <item name="colorPrimaryVariant">@color/void_accent_cyan</item>
+        <item name="colorSecondary">@color/void_accent_cyan</item>
+        <item name="colorOnPrimary">#FF000000</item>
+        <item name="android:windowBackground">@color/void_bg</item>
+        <item name="android:colorBackground">@color/void_bg</item>
+        <item name="android:statusBarColor">@color/void_bg</item>
+        <item name="android:navigationBarColor">@color/void_bg</item>
+        <item name="android:textColorPrimary">@color/void_text_primary</item>
+        <item name="android:textColorSecondary">@color/void_text_secondary</item>
     </style>
 
     <style name="Theme.VoidTurbo.Fullscreen" parent="Theme.VoidTurbo">
         <item name="android:windowFullscreen">true</item>
-        <item name="android:windowActionBar">false</item>
-        <item name="android:windowNoTitle">true</item>
     </style>
 </resources>

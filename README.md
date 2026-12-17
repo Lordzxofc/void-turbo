@@ -1,37 +1,20 @@
-# VOID Turbo v2.0.0
+# VOID Turbo V3.0.0
 
-Utilitário nativo Android (**Kotlin + XML**) com visual minimalista **AMOLED (#000000)** em paisagem fixa, barra lateral flutuante corrigida e camada opcional avançada via **Shizuku** (sem Root).
+Game Turbo leve, organizado e seguro para Android (otimizado para POCO X5 5G / HyperOS, sem root).
 
-## Novidades da v2.0.0
-
-- **Introdução animada (Splash)** em tela cheia horizontal com feixe de luz central e emblema VOID.
-- **Hub "Modo Jogo" em paisagem fixa**: telemetria no topo (Bateria, Temperatura, RAM e FPS), lista lateral de jogos, card central com fundo desfocado gerado dinamicamente e botão **Jogar** à direita.
-- **Correção da barra lateral flutuante (Overlay)**:
-  - Tratamento completo de exceções com log interno copiável.
-  - Recálculo automático das coordenadas em `onConfigurationChanged` com trava de borda para a alça nunca sumir ao girar a tela.
-  - `foregroundServiceType="specialUse"` compatível com Android 14+.
-- **Nova barra lateral em 3 áreas**:
-  - Atalhos rápidos personalizáveis (com tentativa de abrir em janela flutuante quando suportado pelo sistema).
-  - Card de Desempenho / Boost (chaves rápidas + botão **Boost** com relatório real de RAM liberada).
-  - Grade de ferramentas: Não Perturbe (DND), Mira customizável, Bloqueio de toque, Brilho fixo, Cronômetro de respawn, Print de tela (via Acessibilidade opcional), Configurações e Sair do Modo Jogo.
-- **Integração opcional com Shizuku (sem Root)**:
-  - Boost real via `am force-stop` nos apps selecionados (preservando jogo ativo, launcher e sistema).
-  - FPS real via `dumpsys gfxinfo` / `SurfaceFlinger`.
-  - Modo Jogo nativo (`cmd game mode performance/standard`) e taxa de atualização por jogo (restaurada automaticamente ao sair).
-  - Compilação sob demanda (`cmd package compile -m speed -f`).
-  - Exceção de economia de bateria (`dumpsys deviceidle whitelist`).
-- **Perfil por jogo**, **Histórico de sessões** e **Log interno de erros**.
+## Novidades da V3
+- **Arquitetura organizada** em pacotes (`model`, `data`, `core`, `shizuku`, `service`, `ui`).
+- **120 Hz seguro** como padrão dos jogos (somente modos nativos 60/120 Hz, backup automático antes de aplicar, restauração ao sair e botão de emergência).
+- **10 efeitos sonoros futuristas** via `SoundPool` (`res/raw/*.wav`), sem pausar ou abaixar o áudio do jogo.
+- **Animação de lançamento** (`VOID TURBO ENGAGED`) + transições GPU suaves + modo "Reduzir animações".
+- **Barra lateral à prova de crashes** (construída com Views nativas + `ContextThemeWrapper`, submenu interno para ajustar **Mira** e **Configurações rápidas** sem sair do jogo).
+- **Trava de Borda** (anti-toque acidental de palma).
+- **Histórico com Gráfico Canvas** (FPS + temperatura + 1% Low + resumo copiável).
+- **4 temas de cor** (Ciano VOID, Mono Branco, Carmesim, Âmbar) + ícones monocromáticos opcionais.
+- **Backup JSON** completo e **Log de Crash** copiável em 1 toque.
 
 ## Como compilar no GitHub Actions
-
-1. Extraia o ZIP mantendo a estrutura raiz (`.github`, `app`, `gradle`, `build.gradle.kts`, `gradle.properties`, `settings.gradle.kts`, `README.md`).
-2. Envie para o seu repositório no GitHub.
-   - *Importante:* o upload pelo navegador costuma ignorar a pasta oculta `.github`. Se isso acontecer, edite/crie `.github/workflows/build-apk.yml` diretamente pelo site copiando o conteúdo do arquivo local.
-3. Na aba **Actions**, aguarde o workflow `Build VOID Turbo Debug APK` ficar verde.
-4. Baixe o artefato `VOID-Turbo-v2.0.0-debug`, extraia o `.apk` e instale.
-   - Se tiver uma versão anterior com outro nome de pacote, desinstale-a antes para evitar dois apps VOID Turbo.
-
-## Observações para MIUI / HyperOS (POCO X5 5G)
-
-- Em **Configurações > Apps > VOID Turbo > Outras permissões**, ative **Exibir janelas pop-up em segundo plano** e **Início automático**.
-- Para usar comandos de taxa de atualização/escrita via Shizuku em HyperOS/MIUI, ative também **Depuração USB (Configurações de segurança)** nas Opções do desenvolvedor.
+1. Extraia o conteúdo deste ZIP dentro da pasta do seu repositório no GitHub Desktop.
+2. Faça **Commit** e **Push** para a branch `main`.
+3. No GitHub, abra a aba **Actions**, clique na execução mais recente e baixe o artifact **`VOID-Turbo-v3.0.0-debug`**.
+4. Instale o APK (o pacote é `com.voidturbo.v3`, pode conviver com a V2 durante os testes).
