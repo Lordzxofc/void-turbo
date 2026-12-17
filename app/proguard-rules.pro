@@ -1,0 +1,4 @@
+-keep class com.lordzx.voidturbo.shizuku.ShizukuShellService { *; }
+-keep class com.lordzx.voidturbo.shizuku.IShellService { *; }
+-keep class com.lordzx.voidturbo.shizuku.IShellService$* { *; }
+-keep class rikka.shizuku.** { *; }

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="560dp"
+    android:layout_height="300dp"
+    android:background="@drawable/bg_dialog_dark"
+    android:orientation="vertical"
+    android:padding="14dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="LOG INTERNO DE ERROS &amp; EVENTOS"
+        android:textColor="#FFFFFF"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.08" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_card_soft"
+        android:padding="8dp">
+        <TextView
+            android:id="@+id/txtLogBody"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:textColor="#E5FFFFFF"
+            android:textSize="9.5sp"
+            android:textIsSelectable="true" />
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="34dp"
+        android:layout_marginTop="8dp"
+        android:gravity="end"
+        android:orientation="horizontal">
+        <TextView
+            android:id="@+id/btnLogClear"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:paddingHorizontal="14dp"
+            android:gravity="center"
+            android:text="Limpar"
+            android:textColor="#F87171"
+            android:textSize="11sp" />
+        <TextView
+            android:id="@+id/btnLogCopy"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginStart="6dp"
+            android:paddingHorizontal="14dp"
+            android:background="@drawable/bg_btn_outline"
+            android:gravity="center"
+            android:text="Copiar tudo"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp" />
+        <TextView
+            android:id="@+id/btnLogClose"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginStart="8dp"
+            android:paddingHorizontal="16dp"
+            android:background="@drawable/bg_handle_pill"
+            android:gravity="center"
+            android:text="FECHAR"
+            android:textColor="#000000"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>

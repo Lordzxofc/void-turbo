@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="amoled_black">#000000</color>
+    <color name="surface_amoled">#0B0C0F</color>
+    <color name="surface_amoled_elevated">#14161B</color>
+    <color name="graphite_bg">#111216</color>
+    <color name="graphite_surface">#1A1C22</color>
+    <color name="graphite_elevated">#23262E</color>
+
+    <color name="stroke_subtle">#26FFFFFF</color>
+    <color name="stroke_soft">#16FFFFFF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+    <color name="text_muted">#73FFFFFF</color>
+
+    <color name="accent_default">#FFFFFF</color>
+    <color name="accent_on_default">#000000</color>
+
+    <color name="status_ok">#4ADE80</color>
+    <color name="status_warn">#FACC15</color>
+    <color name="status_bad">#F87171</color>
+    <color name="status_info">#38BDF8</color>
+</resources>
